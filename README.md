@@ -84,6 +84,18 @@
 *Click a project to expand it.*
 
 <details open>
+<summary><b>🧪 OWASP ZAP Security Testing on DVWA - Skillogic Internship Project</b> · <a href="https://github.com/kishore-c-bit/owasp-zap-dvwa-security-testing">GitHub</a></summary>
+
+`OWASP ZAP 2.17.0` `DVWA` `Kali Linux` `Fuzzing` `FuzzDB`
+
+- Scanned DVWA in a local Kali Linux lab using the automated scan, passive scan and an active scan of 1715 requests that raised 89 new alerts
+- Reviewed and documented 12 alert types (0 High, 5 Medium, 4 Low, 3 Informational), including a hidden `/.git/config` file, missing CSP and anti-clickjacking headers and directory browsing
+- Intercepted the Brute Force login request with breakpoints, then fuzzed the login (124 messages) and SQL injection inputs (8 messages) using the FuzzDB Files add-on
+- Wrote a full project report and presentation with screenshots, findings and recommended fixes
+
+</details>
+
+<details>
 <summary><b>🔍 Mini SOC using Wazuh - Detection, Triage and Investigation</b></summary>
 
 `Wazuh` `Linux` `Windows` `Apache/Nginx` `MITRE ATT&CK` `Active Response`
