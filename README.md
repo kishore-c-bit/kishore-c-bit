@@ -148,6 +148,8 @@
 
 ## 🏅 Certifications
 
+- ✅ **AI Cyber Security Associate**
+- ✅ **Cyber Security Professional**
 - ✅ **Cyber Security 101 Learning Path** - TryHackMe
 - ✅ **Pre Security Learning Path** - TryHackMe
 - ✅ **Advanced Python** - Simplilearn
