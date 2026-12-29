@@ -148,8 +148,8 @@
 
 ## 🏅 Certifications
 
-- ✅ **AI Cyber Security Associate**
-- ✅ **Cyber Security Professional**
+- ✅ **AI Cyber Security Associate** - IIFIS
+- ✅ **Cyber Security Professional**  - IIFIS
 - ✅ **Cyber Security 101 Learning Path** - TryHackMe
 - ✅ **Pre Security Learning Path** - TryHackMe
 - ✅ **Advanced Python** - Simplilearn
